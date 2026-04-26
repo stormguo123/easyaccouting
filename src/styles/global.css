@@ -1,0 +1,60 @@
+:root {
+  /* PRD：浅灰白背景、深灰正文、中灰辅助；深海蓝 + 天蓝为默认经典蓝 */
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text-primary: #2c3544;
+  --text-secondary: #8a94a6;
+  --primary: #0d4a7a;
+  --primary-soft: #d8ebfa;
+  --accent: #4eb0e8;
+  --accent-soft: #eef7fc;
+  --income: #2fa868;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei',
+    sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.phone-shell {
+  max-width: 420px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--bg);
+  position: relative;
+  padding-bottom: calc(92px + var(--safe-bottom));
+}
+
+.page-wrap {
+  padding: 16px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+html.dark-night {
+  --bg: #12151c;
+  --card-bg: #1c212b;
+  --text-primary: #e8ecf4;
+  --text-secondary: #8b95a8;
+  --primary: #5a7a9a;
+  --primary-soft: #2a3344;
+  --accent: #7a9ab8;
+  --accent-soft: #1e252f;
+}
